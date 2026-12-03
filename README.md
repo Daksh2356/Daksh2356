@@ -4,13 +4,13 @@ Aspiring Software Development Engineer 💣 Full Stack Developer 🌐 React Deve
 ![Frontend Developer 💻 App Developer 📲](https://raw.githubusercontent.com/Daksh2356/Daksh2356/main/git%20readme.gif)
 [![An image of @daksh2356's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/daksh2356)](https://holopin.io/@daksh2356)
 Skills: <br/>
-Tech Stack : HTML, CSS, Reactjs, Nodejs, Expressjs, JDBC, Servlet, Maven, MongoDB, AWS and Flutter <br/>
+Tech Stack : HTML, CSS, React JS, Nodejs, Expressjs, JDBC, Servlet, Maven, MongoDB, AWS and Flutter <br/>
 Programming Languages: C/C++, Java and Javascript <br/>
-Currently working with : C#, AngularJS, SSMS and .NET framework! 🏢
+Currently working with : C#, Angular, SSMS and .NET framework! 🏢
 
 - 🌱 I’m currently learning ***Angular***, and working on my **backend** & **JavaScript** scripts as well.
 - 🧠 Working with N8N, META, Relevance and other popular AI service providers to create robust agentic workflows.
-- 🌟 Curiously working on a Product mindset
+- 🌟 Curiously working on an AI Product mindset
 - 🤔 I’m looking to work in **open source projects around AI**.
 - 💬 Ask me about  **C++, Java, React, Node, AWS, Flutter, and anything that comes in your mind!**. 
 - 😄 Pronouns: **He/Him** 
